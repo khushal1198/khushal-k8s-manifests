@@ -40,14 +40,14 @@ spec:
         - name: SQUARE_ACCESS_TOKEN
           valueFrom:
             secretKeyRef:
-              name: isso-sf-secrets
-              key: square-access-token
+              name: isso-sf-square-production
+              key: access_token
               optional: true
         - name: SQUARE_LOCATION_ID
           valueFrom:
             secretKeyRef:
-              name: isso-sf-secrets
-              key: square-location-id
+              name: isso-sf-square-production
+              key: location_id
               optional: true
         - name: ISSO_JWT_SECRET
           valueFrom:

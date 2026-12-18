@@ -37,6 +37,18 @@ spec:
           value: "ui"
         - name: APP_ENV
           value: "PROD"
+        - name: SQUARE_ACCESS_TOKEN
+          valueFrom:
+            secretKeyRef:
+              name: isso-sf-secrets
+              key: square-access-token
+              optional: true
+        - name: SQUARE_LOCATION_ID
+          valueFrom:
+            secretKeyRef:
+              name: isso-sf-secrets
+              key: square-location-id
+              optional: true
         - name: ISSO_JWT_SECRET
           valueFrom:
             secretKeyRef:

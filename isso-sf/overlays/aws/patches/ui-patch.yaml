@@ -11,7 +11,7 @@ spec:
       - name: ghcr-secret
       containers:
       - name: ui
-        image: ghcr.io/khushal1198/isso_sf-ui:main-8a46aa0
+        image: ghcr.io/khushal1198/isso_sf-ui:main-7a3be28
         env:
         - name: AWS_REGION
           value: "us-east-1"

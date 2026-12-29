@@ -7,7 +7,7 @@ spec:
     spec:
       containers:
       - name: user-service
-        image: ghcr.io/khushal1198/tracc-user:master-ebd928df4b4290263a8d0666a3e0f047d9a858fc
+        image: ghcr.io/khushal1198/tracc-user:master-6f7e7472487e749af5534ee4666adb77ba6a3465
         env:
         # Database configuration from ConfigMap
         - name: DB_HOST

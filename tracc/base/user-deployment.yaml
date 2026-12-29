@@ -36,7 +36,7 @@ spec:
               topologyKey: kubernetes.io/hostname
       containers:
       - name: grpc-user
-        image: ghcr.io/khushal1198/tracc-user:master-6f7e7472487e749af5534ee4666adb77ba6a3465
+        image: ghcr.io/khushal1198/tracc-user:master-237d0c398885bee10b18a8539c00732587a32e66
         ports:
         - containerPort: 50052
           name: grpc
